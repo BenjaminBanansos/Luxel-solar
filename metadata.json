@@ -1,0 +1,6 @@
+{
+  "name": "LUXEL SOLAR - Architectural Solar & Storage",
+  "description": "Architectural solar, storage, and EPC engineering for modern homes and commercial facilities across Kerala.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
