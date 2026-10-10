@@ -94,9 +94,9 @@ Please contact me to schedule the free site visit and feasibility survey.`;
   };
 
   return (
-    <div className="flex flex-col w-full">
+    <div className="flex flex-col w-full bg-[#f9f9fb] text-[#1a1c1d]">
       {/* SECTION 1: HERO */}
-      <section className="relative w-full pt-12 pb-20 md:pt-16 md:pb-24 overflow-hidden px-4 sm:px-6 lg:px-10 max-w-[1536px] mx-auto">
+      <section className="relative w-full bg-[#f9f9fb] pt-8 sm:pt-12 pb-16 md:pb-24 overflow-hidden px-4 sm:px-6 lg:px-10 max-w-[1536px] mx-auto">
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
           {/* Left Column: Hero Narrative */}
           <div className="lg:col-span-7 flex flex-col items-start space-y-6">
@@ -174,21 +174,21 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                   className="w-full h-full object-cover contrast-[105%]"
                   loading="lazy"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent"></div>
-                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-white">
+                <div className="absolute inset-0 bg-gradient-to-t from-black/55 via-black/10 to-transparent"></div>
+                <div className="absolute bottom-3 left-3 right-3 p-3 rounded-xl bg-black/50 backdrop-blur-md border border-white/15 flex items-center justify-between text-white shadow-sm">
                   <div>
-                    <span className="font-mono text-[10px] text-gray-300 uppercase tracking-widest block">
+                    <span className="font-mono text-[9.5px] text-[#ffba44] uppercase tracking-wider block font-medium">
                       Capacity Installed
                     </span>
-                    <span className="font-display font-medium text-2xl tracking-tight">
+                    <span className="font-display font-medium text-xl sm:text-2xl tracking-tight">
                       5 kW On-Grid
                     </span>
                   </div>
                   <div className="text-right">
-                    <span className="font-mono text-[10px] text-emerald-300 uppercase tracking-widest block">
+                    <span className="font-mono text-[9.5px] text-emerald-300 uppercase tracking-wider block font-medium">
                       Monthly Saving
                     </span>
-                    <span className="font-display text-xl font-semibold text-emerald-400">
+                    <span className="font-display text-lg sm:text-xl font-semibold text-emerald-400">
                       ~₹5,400
                     </span>
                   </div>
@@ -292,7 +292,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                 loading="lazy"
               />
             </div>
-            <div className="absolute -bottom-5 -right-5 hidden sm:block bg-[#181b25] text-white p-5 rounded-xl max-w-xs shadow-xl border border-[#2f3132]">
+            <div className="absolute -bottom-5 -right-5 hidden sm:block bg-[#161922] text-white p-5 rounded-xl max-w-xs shadow-md border border-[#2b3040]">
               <span className="font-mono text-[10px] text-[#ffba44] tracking-widest uppercase block mb-1">
                 Local & Accountable
               </span>
@@ -657,7 +657,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
           </div>
 
           {/* Quick Lead Form Column */}
-          <div className="lg:col-span-5 bg-[#121316] text-white rounded-2xl p-6 sm:p-10 shadow-2xl border border-[#2f3132]">
+          <div className="lg:col-span-5 bg-[#141722] text-white rounded-2xl p-6 sm:p-10 shadow-lg border border-[#282d3e]">
             <div className="mb-6">
               <span className="font-mono text-[10px] text-[#ffba44] tracking-widest uppercase block mb-1.5">
                 Free Consultation
@@ -665,14 +665,14 @@ Please contact me to schedule the free site visit and feasibility survey.`;
               <h3 className="font-display font-light text-2xl sm:text-3xl text-white mb-2">
                 Book a Free Rooftop Visit
               </h3>
-              <p className="font-sans text-xs text-[#808390] font-light leading-relaxed">
+              <p className="font-sans text-xs text-[#9aa0b0] font-light leading-relaxed">
                 Our solar engineer will measure your roof, analyze sunlight, and calculate your exact savings.
               </p>
             </div>
 
             <form onSubmit={handleQuickFormSubmit} className="space-y-4">
               <div>
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#808390] mb-1">
+                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#9aa0b0] mb-1">
                   Your Full Name *
                 </label>
                 <input
@@ -681,12 +681,12 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                   value={formName}
                   onChange={(e) => setFormName(e.target.value)}
                   placeholder="e.g. Thomas Mathew"
-                  className="w-full px-3.5 py-2.5 rounded bg-[#181b25] border border-[#2f3132] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
+                  className="w-full px-3.5 py-2.5 rounded-lg bg-[#1c202d] border border-[#2f3547] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
                 />
               </div>
 
               <div>
-                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#808390] mb-1">
+                <label className="block font-mono text-[10px] uppercase tracking-wider text-[#9aa0b0] mb-1">
                   Phone / WhatsApp Number *
                 </label>
                 <input
@@ -695,13 +695,13 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                   value={formPhone}
                   onChange={(e) => setFormPhone(e.target.value)}
                   placeholder="+91 98765 43210"
-                  className="w-full px-3.5 py-2.5 rounded bg-[#181b25] border border-[#2f3132] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
+                  className="w-full px-3.5 py-2.5 rounded-lg bg-[#1c202d] border border-[#2f3547] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
                 />
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                 <div>
-                  <label className="block font-mono text-[10px] uppercase tracking-wider text-[#808390] mb-1">
+                  <label className="block font-mono text-[10px] uppercase tracking-wider text-[#9aa0b0] mb-1">
                     Town / Area *
                   </label>
                   <input
@@ -710,17 +710,17 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                     value={formTown}
                     onChange={(e) => setFormTown(e.target.value)}
                     placeholder="Irinjalakuda, Kochi, etc."
-                    className="w-full px-3.5 py-2.5 rounded bg-[#181b25] border border-[#2f3132] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
+                    className="w-full px-3.5 py-2.5 rounded-lg bg-[#1c202d] border border-[#2f3547] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
                   />
                 </div>
                 <div>
-                  <label className="block font-mono text-[10px] uppercase tracking-wider text-[#808390] mb-1">
+                  <label className="block font-mono text-[10px] uppercase tracking-wider text-[#9aa0b0] mb-1">
                     Requirement *
                   </label>
                   <select
                     value={formReq}
                     onChange={(e) => setFormReq(e.target.value)}
-                    className="w-full px-2.5 py-2.5 rounded bg-[#181b25] border border-[#2f3132] text-white text-xs font-sans focus:outline-none focus:border-[#ffba44]"
+                    className="w-full px-2.5 py-2.5 rounded-lg bg-[#1c202d] border border-[#2f3547] text-white text-xs font-sans focus:outline-none focus:border-[#ffba44]"
                   >
                     <option>Home Solar (PM Surya Ghar)</option>
                     <option>Solar with Battery Backup</option>
@@ -732,7 +732,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
 
               <button
                 type="submit"
-                className="w-full mt-2 py-3.5 rounded bg-[#10b981] hover:bg-[#059669] text-white font-mono text-xs uppercase tracking-widest font-semibold transition-all shadow-md cursor-pointer flex items-center justify-center gap-2"
+                className="w-full mt-2 py-3.5 rounded-lg bg-[#10b981] hover:bg-[#059669] text-white font-mono text-xs uppercase tracking-widest font-semibold transition-all shadow-md cursor-pointer flex items-center justify-center gap-2 active:scale-98"
               >
                 <span className="material-symbols-outlined text-[18px]">chat</span>
                 <span>Send Request via WhatsApp</span>
@@ -761,7 +761,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
               </div>
             )}
 
-            <div className="mt-6 pt-5 border-t border-[#2f3132] flex items-center justify-between font-mono text-[10px] text-[#808390]">
+            <div className="mt-6 pt-5 border-t border-[#282d3e] flex items-center justify-between font-mono text-[10px] text-[#808390]">
               <span>100% FREE • NO OBLIGATION</span>
               <span className="text-white">HOTLINE: +91 98765 43210</span>
             </div>

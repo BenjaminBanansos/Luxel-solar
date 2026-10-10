@@ -3,7 +3,7 @@ import React from 'react';
 export const EmergencyBanner: React.FC = () => {
   return (
     <section className="w-full px-4 sm:px-6 lg:px-10 py-6 max-w-[1536px] mx-auto">
-      <div className="w-full p-6 sm:p-8 lg:p-10 bg-[#181b25] text-[#ffffff] rounded-2xl shadow-lg relative overflow-hidden border border-[#2f3132]">
+      <div className="w-full p-6 sm:p-8 lg:p-10 bg-[#141722] text-[#ffffff] rounded-2xl shadow-sm relative overflow-hidden border border-[#2b3040]">
         {/* Ambient technical waveform vector background */}
         <div className="absolute right-0 top-0 w-96 h-full opacity-10 pointer-events-none">
           <svg className="w-full h-full stroke-current" fill="none" viewBox="0 0 200 200">

@@ -38,8 +38,17 @@ export default function App() {
     setIsQuoteOpen(true);
   };
 
+  const isDarkScreen =
+    activeTab === 'storage-and-inverters' ||
+    activeTab === 'installation-and-engineering' ||
+    activeTab === 'contact-and-consultation';
+
   return (
-    <div className="min-h-screen w-full overflow-x-hidden flex flex-col bg-[#0a0c10] text-[#e0e3eb] selection:bg-[#f59e0b] selection:text-[#0a0c10]">
+    <div
+      className={`min-h-screen w-full overflow-x-hidden flex flex-col transition-colors duration-200 ${
+        isDarkScreen ? 'bg-[#0a0c10] text-[#e0e3eb]' : 'bg-[#f9f9fb] text-[#1a1c1d]'
+      } selection:bg-[#f59e0b] selection:text-[#0a0c10]`}
+    >
       {/* Fixed Sticky Header */}
       <Header
         activeTab={activeTab}
