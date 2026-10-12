@@ -126,7 +126,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
               </button>
 
               <a
-                href="https://wa.me/919876543210?text=Hello%20LUXEL%20Solar!%20I%20would%20like%20to%20inquire%20about%20a%20free%20rooftop%20survey."
+                href="https://wa.me/919497800103?text=Hello%20LUXEL%20Solar!%20I%20would%20like%20to%20inquire%20about%20a%20free%20rooftop%20survey."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-full border border-[#c6c6cc] hover:border-[#000000] text-[#000000] font-mono text-xs uppercase tracking-widest transition-colors bg-white/60 active:scale-95"
@@ -694,7 +694,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                   required
                   value={formPhone}
                   onChange={(e) => setFormPhone(e.target.value)}
-                  placeholder="+91 98765 43210"
+                  placeholder="+91 94978 00103"
                   className="w-full px-3.5 py-2.5 rounded-lg bg-[#1c202d] border border-[#2f3547] text-white placeholder-[#76777c] text-xs font-sans focus:outline-none focus:border-[#ffba44]"
                 />
               </div>
@@ -763,7 +763,7 @@ Please contact me to schedule the free site visit and feasibility survey.`;
 
             <div className="mt-6 pt-5 border-t border-[#282d3e] flex items-center justify-between font-mono text-[10px] text-[#808390]">
               <span>100% FREE • NO OBLIGATION</span>
-              <span className="text-white">HOTLINE: +91 98765 43210</span>
+              <span className="text-white">HOTLINE: +91 94978 00103</span>
             </div>
           </div>
         </div>
@@ -904,8 +904,8 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                       Call Us Directly
                     </span>
                     <p className="font-sans text-xs text-[#45464b] font-light">
-                      <a href="tel:+919876543210" className="hover:text-[#000000] font-medium text-[#000000]">
-                        +91 98765 43210
+                      <a href="tel:+919497800103" className="hover:text-[#000000] font-medium text-[#000000]">
+                        +91 94978 00103
                       </a>{' '}
                       • Mon – Sat, 9:00 AM – 6:30 PM
                     </p>
@@ -923,12 +923,12 @@ Please contact me to schedule the free site visit and feasibility survey.`;
                     <p className="font-sans text-xs text-[#45464b] font-light">
                       Send a photo of your latest bill for instant sizing:{' '}
                       <a
-                        href="https://wa.me/919876543210"
+                        href="https://wa.me/919497800103"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-[#005236] font-semibold hover:underline"
                       >
-                        +91 98765 43210
+                        +91 94978 00103
                       </a>
                     </p>
                   </div>
@@ -937,14 +937,14 @@ Please contact me to schedule the free site visit and feasibility survey.`;
 
               <div className="pt-2 flex flex-col sm:flex-row gap-3 sm:gap-4 w-full sm:w-auto">
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+919497800103"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#000000] text-white font-mono text-xs uppercase tracking-wider hover:bg-[#181b25] transition-all text-center"
                 >
                   <span className="material-symbols-outlined text-[16px]">call</span>
                   <span>Call Now</span>
                 </a>
                 <a
-                  href="https://wa.me/919876543210"
+                  href="https://wa.me/919497800103"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-full bg-[#10b981] text-white font-mono text-xs uppercase tracking-wider hover:bg-[#059669] transition-all shadow-xs text-center"

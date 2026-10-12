@@ -102,11 +102,11 @@ export const Header: React.FC<HeaderProps> = ({
           <div className="flex items-center gap-1.5 sm:gap-3 shrink-0">
             {/* Phone Helpline Link (Desktop Only) */}
             <a
-              href="tel:+919876543210"
+              href="tel:+919497800103"
               className="hidden 2xl:flex items-center gap-2 px-3 py-1.5 text-[#45464b] hover:text-[#000000] font-mono text-xs transition-colors rounded-md hover:bg-[#edeef0]"
             >
               <span className="w-1.5 h-1.5 rounded-full bg-[#10b981] animate-pulse"></span>
-              <span>+91 98765 43210</span>
+              <span>+91 94978 00103</span>
             </a>
 
             {/* Primary Quote Button */}
@@ -229,14 +229,14 @@ export const Header: React.FC<HeaderProps> = ({
 
               <div className="grid grid-cols-2 gap-2.5 pt-1">
                 <a
-                  href="tel:+919876543210"
+                  href="tel:+919497800103"
                   className="py-3 px-3 bg-[#f9f9fb] hover:bg-[#f0f0f3] border border-[#e2e2e4] rounded-xl font-mono text-xs text-[#000000] font-semibold flex items-center justify-center gap-1.5 text-center transition-colors"
                 >
                   <Phone className="w-4 h-4 text-[#805600]" />
                   <span>Call Us</span>
                 </a>
                 <a
-                  href="https://wa.me/919745122899?text=Hello%20LUXEL%20Solar!%20I%20am%20interested%20in%20a%20solar%20consultation."
+                  href="https://wa.me/919497800103?text=Hello%20LUXEL%20Solar!%20I%20am%20interested%20in%20a%20solar%20consultation."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="py-3 px-3 bg-[#f9f9fb] hover:bg-[#f0f0f3] border border-[#e2e2e4] rounded-xl font-mono text-xs text-[#005236] font-semibold flex items-center justify-center gap-1.5 text-center transition-colors"

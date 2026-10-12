@@ -1,4 +1,4 @@
-export const LUXEL_WHATSAPP_NUMBER = '919745122899';
+export const LUXEL_WHATSAPP_NUMBER = '919497800103';
 
 export function getWhatsAppUrl(message: string): string {
   const cleanNumber = LUXEL_WHATSAPP_NUMBER.replace(/\D/g, '');

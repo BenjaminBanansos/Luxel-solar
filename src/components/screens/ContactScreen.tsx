@@ -110,7 +110,7 @@ Please confirm this site audit request and arrange the engineering visit.`;
           <div className="mt-8 flex flex-wrap items-center gap-6 font-mono text-xs text-[#6c7285] border-t border-[#222735] pt-6">
             <div className="flex items-center gap-2 text-[#ffffff]">
               <span className="material-symbols-outlined text-[#f59e0b] text-base">support_agent</span>
-              <span>DIRECT DESK: +91 97451 22899</span>
+              <span>DIRECT DESK: +91 94978 00103</span>
             </div>
             <div className="flex items-center gap-2 text-[#ffffff]">
               <span className="material-symbols-outlined text-[#10b981] text-base">chat</span>
@@ -217,7 +217,7 @@ Please confirm this site audit request and arrange the engineering visit.`;
                         required
                         value={phone}
                         onChange={(e) => setPhone(e.target.value)}
-                        placeholder="+91 98460 00000"
+                        placeholder="+91 94978 00103"
                         className="w-full bg-[#181b25] border border-[#222735] px-3.5 py-2.5 text-sm text-[#ffffff] focus:border-[#f59e0b] focus:outline-none font-mono"
                       />
                     </div>
@@ -450,7 +450,7 @@ Please confirm this site audit request and arrange the engineering visit.`;
                   </span>
                   <div>
                     <span className="text-[#ffffff] font-semibold block">Direct Technical Hotline:</span>
-                    <span className="font-mono text-[#ffffff]">+91 97451 22899 / +91 94471 34910</span>
+                    <span className="font-mono text-[#ffffff]">+91 94978 00103</span>
                   </div>
                 </div>
 
@@ -596,11 +596,11 @@ Please confirm this site audit request and arrange the engineering visit.`;
         </p>
         <div className="mt-6 flex flex-wrap justify-center gap-4">
           <a
-            href="tel:+919745122899"
+            href="tel:+919497800103"
             className="px-6 py-3 bg-[#f59e0b] hover:bg-[#d97706] text-[#0a0c10] font-bold text-xs uppercase tracking-wider transition-colors inline-flex items-center gap-2"
           >
             <span className="material-symbols-outlined text-base">call</span>
-            Call +91 97451 22899
+            Call +91 94978 00103
           </a>
           <button
             type="button"

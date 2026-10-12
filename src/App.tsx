@@ -115,7 +115,7 @@ export default function App() {
       {/* Quick Floating Action for Mobile */}
       <aside aria-label="Quick contact actions" className="fixed bottom-4 right-4 z-40 sm:hidden flex items-center gap-2">
         <a
-          href="tel:+919745122899"
+          href="tel:+919497800103"
           className="w-12 h-12 rounded-full bg-[#181b25] border border-[#222735] text-[#f59e0b] flex items-center justify-center shadow-2xl active:scale-95 transition-transform"
           aria-label="Call Solar Hotline"
         >

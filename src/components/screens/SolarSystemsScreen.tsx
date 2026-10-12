@@ -766,7 +766,7 @@ Please send me the formal proposal and schedule an on-site structural audit.`;
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+91 98765 43210"
+                    placeholder="+91 94978 00103"
                     className="w-full px-3.5 py-2.5 bg-[#f3f3f5] text-[#000000] rounded border border-[#e2e2e4] focus:outline-none focus:bg-white font-sans text-sm"
                   />
                 </div>

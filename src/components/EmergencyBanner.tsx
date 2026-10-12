@@ -32,11 +32,11 @@ export const EmergencyBanner: React.FC = () => {
 
           <div className="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 lg:items-end justify-center w-full">
             <a
-              href="tel:+919876543210"
+              href="tel:+919497800103"
               className="w-full sm:w-auto px-4 sm:px-5 py-3 sm:py-3.5 bg-[#fdb329] text-[#281800] hover:bg-[#ffba44] transition-all rounded flex items-center justify-center gap-2 font-mono text-[11px] sm:text-xs uppercase tracking-wider font-semibold shadow-md text-center"
             >
               <span className="material-symbols-outlined text-[18px] sm:text-[20px] shrink-0">support_agent</span>
-              <span className="truncate">EMERGENCY DISPATCH: +91 98765 43210</span>
+              <span className="truncate">EMERGENCY DISPATCH: +91 94978 00103</span>
             </a>
             <span className="font-mono text-[10px] sm:text-[11px] text-[#808390] text-center lg:text-right uppercase">
               TYPICAL DIAGNOSTIC RESPONSE ≤ 180 MINUTES IN KERALA

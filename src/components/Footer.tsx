@@ -195,8 +195,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAudit }) => {
             <ul className="space-y-2 font-sans text-xs text-[#45464b]">
               <li className="flex items-center gap-1.5">
                 <span className="material-symbols-outlined text-[16px]">call</span>
-                <a href="tel:+919876543210" className="hover:text-[#000000]">
-                  +91 98765 43210
+                <a href="tel:+919497800103" className="hover:text-[#000000]">
+                  +91 94978 00103
                 </a>
               </li>
               <li className="flex items-center gap-1.5">

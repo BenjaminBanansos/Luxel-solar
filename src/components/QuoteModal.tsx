@@ -174,7 +174,7 @@ Please send me the formal quotation and schedule a site survey.`;
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="+91 98460 12345"
+                    placeholder="+91 94978 00103"
                     className="w-full bg-[#181b25] border border-[#222735] px-3.5 py-2 text-sm text-[#ffffff] focus:border-[#f59e0b] focus:outline-none font-mono"
                   />
                 </div>
@@ -277,8 +277,8 @@ Please send me the formal quotation and schedule a site survey.`;
               <div className="text-center pt-2 border-t border-[#1e2330]">
                 <span className="text-[11px] text-[#6c7285]">
                   Need immediate phone assistance? Call{' '}
-                  <a href="tel:+919745122899" className="text-[#f59e0b] font-mono hover:underline">
-                    +91 97451 22899
+                  <a href="tel:+919497800103" className="text-[#f59e0b] font-mono hover:underline">
+                    +91 94978 00103
                   </a>
                 </span>
               </div>
