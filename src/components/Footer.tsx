@@ -201,8 +201,8 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAudit }) => {
               </li>
               <li className="flex items-center gap-1.5">
                 <span className="material-symbols-outlined text-[16px]">mail</span>
-                <a href="mailto:epc@luxelsolar.com" className="hover:text-[#000000]">
-                  epc@luxelsolar.com
+                <a href="mailto:epc@luxelsolar.in" className="hover:text-[#000000]">
+                  epc@luxelsolar.in
                 </a>
               </li>
               <li className="flex items-center gap-1.5">

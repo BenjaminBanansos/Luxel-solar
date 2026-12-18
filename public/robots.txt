@@ -28,6 +28,6 @@ User-agent: cohere-ai
 Allow: /
 
 # Sitemaps and AI context
-Sitemap: /sitemap.xml
+Sitemap: https://luxelsolar.in/sitemap.xml
 # LLM Context summary for AI search engines
 # See: /llms.txt
